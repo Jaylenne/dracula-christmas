@@ -1,0 +1,62 @@
+{
+  "id": "dracula-christmas",
+  "label": "Dracula Christmas",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1e1f29",
+    "foreground": "#f5f6fa",
+    "primary": "#c93b52",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#8be9fd",
+    "sidebar": "#171821",
+    "sidebarStrong": "#13141c",
+    "card": "#232738",
+    "cardStrong": "#282e44",
+    "homeGlow": "#8be9fd26",
+    "border": "#8ecbff3d",
+    "borderStrong": "#b5e2ff66",
+    "cardBorder": "#a8dcff5c",
+    "cardBorderStrong": "#cceeff8a",
+    "link": "#bd93f9",
+    "success": "#52e09b",
+    "warning": "#f4c97a",
+    "error": "#ff6b7a"
+  },
+  "syntax": {
+    "comment": "#8290c4",
+    "punctuation": "#cfd4e6",
+    "property": "#8be9fd",
+    "deleted": "#ff6b7a",
+    "inserted": "#52e09b",
+    "tag": "#ff79a8",
+    "constant": "#bd93f9",
+    "number": "#bd93f9",
+    "string": "#f4d58d",
+    "attrName": "#52e09b",
+    "builtin": "#8be9fd",
+    "operator": "#ff79a8",
+    "variable": "#f5f6fa",
+    "attrValue": "#f4d58d",
+    "keyword": "#ff79a8",
+    "function": "#52e09b",
+    "className": "#8be9fd",
+    "regex": "#ffb86c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-snow.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-snow.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-snowman.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
