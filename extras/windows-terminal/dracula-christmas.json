@@ -1,0 +1,23 @@
+{
+  "name": "Dracula Christmas",
+  "background": "#1e1f29",
+  "foreground": "#f5f6fa",
+  "cursorColor": "#f4c97a",
+  "selectionBackground": "#393e59",
+  "black": "#171821",
+  "red": "#e0485e",
+  "green": "#52e09b",
+  "yellow": "#f4d58d",
+  "blue": "#bd93f9",
+  "purple": "#ff79a8",
+  "cyan": "#8be9fd",
+  "white": "#e6eaf5",
+  "brightBlack": "#6272a4",
+  "brightRed": "#ff6b7a",
+  "brightGreen": "#6ef0b0",
+  "brightYellow": "#ffe4a3",
+  "brightBlue": "#d2b4ff",
+  "brightPurple": "#ff99bf",
+  "brightCyan": "#b3f2ff",
+  "brightWhite": "#ffffff"
+}

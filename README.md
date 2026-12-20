@@ -51,6 +51,30 @@ agy plugin install https://github.com/Jaylenne/dracula-christmas
 
 ---
 
+## Terminal & Antigravity CLI Support / 终端与 CLI 适配
+
+### Antigravity CLI (`agy`)
+
+Inside an `agy` session, import the native CLI color scheme in one command:
+
+```text
+/theme import https://github.com/Jaylenne/dracula-christmas/blob/main/extras/antigravity-cli/dracula-christmas.json
+```
+
+Or copy `extras/antigravity-cli/dracula-christmas.json` into `~/.gemini/antigravity-cli/themes/` and switch with `/theme Dracula Christmas`.
+
+### Windows Terminal
+
+1. Add the scheme from `extras/windows-terminal/dracula-christmas.json` to `schemes` in Windows Terminal `settings.json`.
+2. Optional snowy background: set `backgroundImage` to `extras/terminal-bg.png` (`backgroundImageOpacity: 0.48`, `backgroundImageStretchMode: "uniformToFill"`, `backgroundImageAlignment: "bottomRight"`).
+
+### macOS iTerm2
+
+1. Download `extras/iterm2/Dracula-Christmas.itermcolors` and double-click to import into iTerm2 (**Settings → Profiles → Colors → Color Presets… → Dracula-Christmas**).
+2. Optional snowy background: in **Settings → Profiles → Window → Background Image**, select `extras/terminal-bg.png` (Scale to Fill, Blending ~`35–45%`).
+
+---
+
 ## Structure / 目录结构
 
 ```text
